@@ -2,14 +2,14 @@ package main
 
 
 import (
-"fmt"
-"github.com/bekasyl00/adp/Wallet"
-    "github.com/bekasyl00/adp/Hotel"
-    "github.com/bekasyl00/adp/Employee"
-    "github.com/bekasyl00/adp/Gym"
 
-
+    "fmt"
+    "github.com/bekasyl00/Assignment1/Wallet"
+    "github.com/bekasyl00/Assignment1/Hotel"
+    "github.com/bekasyl00/Assignment1/Employee"
+    "github.com/bekasyl00/Assignment1/Gym"
 )
+
 
 
 func main() {
